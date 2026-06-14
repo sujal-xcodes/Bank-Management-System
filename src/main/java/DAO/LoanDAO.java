@@ -14,7 +14,7 @@ public class LoanDAO {
         boolean f = false;
 
         try {
-        	System.out.println("customer id ="+loan.getCustomerId());
+      //  	System.out.println("customer id ="+loan.getCustomerId());
         	System.out.println("getLoanType ="+loan.getLoanType());
         	System.out.println("getAmount  ="+loan.getAmount());
         	System.out.println("getDuration  ="+loan.getDuration());
